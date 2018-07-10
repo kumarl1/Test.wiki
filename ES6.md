@@ -8,7 +8,11 @@ console.log(id)
 
 2) Block scoping in es6
  var a=10;   { var a=20 } console.log(a) //output 10    
-
 3) Clouser problem rsolved with let keyword   
 4) Arrow function 
-5) Bind,call,apply (objectScope) will not work with arrow function                                              
+5) Bind,call,apply (objectScope) will not work with arrow function          
+6)for of loop
+7) Template literal   
+8) Rest and spread (...)
+9) Destructuring
+                              
