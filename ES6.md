@@ -20,5 +20,12 @@ console.log(id)
 -------------------------------------------------*****************------------------------------------------------------
 
 1) Import module
+2) Class
+3) Extends
+4) Super()/Super.supperClassFunciton
+5) Static
+6) Map(),Set()
+
+
 
                               
