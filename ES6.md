@@ -48,6 +48,23 @@ class Derived extends Abstract {
 const a = new Abstract(); // new.target is Abstract, so it throws
 const b = new Derived(); // new.target is Derived, so no error
 
+
+--------------------TypeScript----------------------------------
+1) Decorator Example
+
+function simpleDecorator(userName){
+return function(target){
+  target.libs = userName;
+}
+ 		
+}
+@simpleDecorator("amit sharma")
+class decoClass{
+
+
+}
+console.log(decoClass.libs);
+
  
 
 
