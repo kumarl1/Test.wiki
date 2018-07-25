@@ -16,6 +16,9 @@ console.log(id)
 8) Rest and spread (...)
 9) Destructuring
 
+
+
+
 -------------------------------------------------*****************----------------------------------------------
 -------------------------------------------------*****************------------------------------------------------------
 
@@ -25,6 +28,27 @@ console.log(id)
 4) Super()/Super.supperClassFunciton
 5) Static
 6) Map(),Set()
+
+-----------------------Abstract class not supported in ES6 but We can archive this---------------
+class Abstract {
+  constructor() {
+    if (new.target === Abstract) {
+      throw new TypeError("Cannot construct Abstract instances directly");
+    }
+  }
+}
+
+class Derived extends Abstract {
+  constructor() {
+    super();
+    // more Derived-specific stuff here, maybe
+  }
+}
+
+const a = new Abstract(); // new.target is Abstract, so it throws
+const b = new Derived(); // new.target is Derived, so no error
+
+ 
 
 
 
