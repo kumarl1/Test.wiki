@@ -19,6 +19,7 @@
 
 
 ### ****Service ****
+[UseClass,Usevalue,Usefactory](https://medium.com/front-end-hacking/angular-2-an-introduction-of-bootstrap-and-providers-1c60ffbb7604)
 
 
 Routing
