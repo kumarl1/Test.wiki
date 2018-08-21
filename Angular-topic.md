@@ -1,0 +1,30 @@
+1) Event Emitter
+2) Input/output
+3) Change detection / onPush and Default
+4) Zone js
+5) HostListener/ HostBinding
+6) BootStarp manully.
+7) Main.ts
+8) JIT/AOT
+9)  Custom decorator
+10) Custom pipe
+11) Async Pipe
+12) Directive vs Pipe
+13) Create Dynamic component
+14) viewcontainerref /ElementRef/ TemplateRef  ( Must ready in depth)
+15) Renderer vs TemplateRef
+16) TrackBy
+17) Create Custom structural directive (like *ngIf)
+18) ng-template and ng-container
+
+
+### ****Service ****
+
+
+Routing
+
+RxJS
+
+
+Form 
+  
