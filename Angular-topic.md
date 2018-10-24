@@ -2,6 +2,7 @@
 2) Input/output
 3) Change detection / onPush and Default
 https://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html
+Note:- this.cdr.detectChanges() only runs change detection for the current component (and descendants).
 4) Zone js
 5) HostListener/ HostBinding
 6) BootStarp manully.
